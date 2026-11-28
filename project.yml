@@ -7,7 +7,9 @@ targets:
   GlassTube:
     type: application
     platform: iOS
-    sources: [Sources]
+    sources:
+      - path: .
+        includes: ["*.swift"]
     info:
       path: Info.plist
       properties:
