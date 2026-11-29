@@ -6,7 +6,7 @@ final class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication,
                      didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        let w = UIWindow(frame: UIScreen.main.bounds)
+        let w = GlassWindow(frame: UIScreen.main.bounds)
         w.overrideUserInterfaceStyle = .dark
         w.rootViewController = WebViewController()
         w.makeKeyAndVisible()
